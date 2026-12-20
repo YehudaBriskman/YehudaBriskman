@@ -66,8 +66,8 @@
     <g class="rise" style="animation:rise .55s ease-out 1.16s both">
       <rect x="722" y="186" width="206" height="76" rx="8" fill="#121722" stroke="#232a38"/>
       <text x="736" y="206" font-size="11" fill="#8b95a7">$ active days</text>
-      <text x="736" y="237" font-size="30" font-weight="800" fill="#e6edf3">120<tspan font-size="13" font-weight="400" fill="#8b95a7"> / 371</tspan></text>
-      <text x="736" y="254" font-size="10.5" fill="#5b6475">32% of the year</text>
+      <text x="736" y="237" font-size="30" font-weight="800" fill="#e6edf3">119<tspan font-size="13" font-weight="400" fill="#8b95a7"> / 365</tspan></text>
+      <text x="736" y="254" font-size="10.5" fill="#5b6475">33% of the year</text>
     </g>
     <g class="rise" style="animation:rise .55s ease-out 1.28s both">
       <rect x="500" y="274" width="206" height="76" rx="8" fill="#121722" stroke="#232a38"/>
@@ -78,7 +78,7 @@
     <g class="rise" style="animation:rise .55s ease-out 1.40s both">
       <rect x="722" y="274" width="206" height="76" rx="8" fill="#121722" stroke="#232a38"/>
       <text x="736" y="294" font-size="11" fill="#8b95a7">$ avg / active day</text>
-      <text x="736" y="325" font-size="30" font-weight="800" fill="#e6edf3">59.5<tspan font-size="13" font-weight="400" fill="#8b95a7"> </tspan></text>
+      <text x="736" y="325" font-size="30" font-weight="800" fill="#e6edf3">60.0<tspan font-size="13" font-weight="400" fill="#8b95a7"> </tspan></text>
       <text x="736" y="342" font-size="10.5" fill="#5b6475">contributions</text>
     </g>
   <g class="rise" style="animation:rise .55s ease-out 1.4s both">
